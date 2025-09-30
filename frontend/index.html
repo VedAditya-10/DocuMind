@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CollegeGPT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <div class="brand">CollegeGPT</div>
+        <label class="file">
+          <input id="file" type="file" accept=".pdf,.txt,.md" />
+          <span id="file-label">Upload Document</span>
+        </label>
+      </header>
+
+      <div class="main-container">
+        <div class="welcome-section" id="welcome">
+          <h1>What can I help you with?</h1>
+          <p>Upload a document and ask me anything about it</p>
+        </div>
+
+        <main id="chat" class="chat-container"></main>
+
+        <div class="input-section">
+          <div class="input-container">
+            <div class="input-wrapper">
+              <span class="input-icon">+</span>
+              <textarea id="prompt" rows="1" placeholder="Ask anything about your document..."></textarea>
+              <button id="send" class="send-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <path d="M7 11L12 6L17 11M12 18V7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div id="sources" class="sources-container"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
+
