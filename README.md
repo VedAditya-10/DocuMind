@@ -33,8 +33,7 @@ python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
 - Data is in-memory; cleared on server restart
 - Default models: chat `llama3.2`, embed `nomic-embed-text`
 
-### License
-Add your license (e.g., MIT).
+
 
 
 
